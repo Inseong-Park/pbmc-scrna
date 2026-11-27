@@ -10,6 +10,8 @@
 
 이 데이터는 Seurat 공식 튜토리얼에 쓰이는 데이터이고, QC 기준(유전자 200–2,500, 미토콘드리아 5%)과 resolution 0.5는 튜토리얼 값과 같다. 이 저장소의 목적은 같은 값을 받아 적는 것이 아니라, 각 값을 직접 정하고 그 근거를 확인하는 과정을 연습하는 것이다. 튜토리얼과 다르게 한 부분(doublet 제거, PC 개수를 정한 방법, resolution 비교, 가설 확인)은 아래에 따로 적었다.
 
+**Python 재현:** 같은 분석을 Python의 scanpy로 처음부터 다시 하고, 단계마다 이 저장소의 결과와 비교했다 → [pbmc-scanpy](https://github.com/Inseong-Park/pbmc-scanpy). 설정을 Seurat과 같게 맞추면 QC, PCA, 마커가 거의 같았고, scanpy 기본값을 그대로 쓰면 Naive와 Memory CD4 T의 경계가 다르게 나뉘고 수지상세포와 혈소판을 놓쳤다.
+
 ---
 
 ## 데이터와 도구
